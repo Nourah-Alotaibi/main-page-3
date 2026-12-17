@@ -1,0 +1,21 @@
+{
+  "name": "main-page-3",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node build.mjs && tailwindcss -c tailwind.config.cjs -i ./src/requests.css -o ../wwwroot/dist/requests.css --minify",
+    "test": "node test.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/container-queries": "^0.1.1",
+    "@tailwindcss/forms": "^0.5.11",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0",
+    "tailwindcss": "^3.4.17"
+  },
+  "private": true
+}

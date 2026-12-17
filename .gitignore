@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+Client/node_modules/
+wwwroot/dist/
+*.user
+*.log

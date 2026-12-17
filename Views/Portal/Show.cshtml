@@ -1,0 +1,20 @@
+@model PortalPage
+<!doctype html>
+<html lang="@Model.Language" dir="@(Model.Language == "ar" ? "rtl" : "ltr")">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>@Model.Title</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  @foreach (var url in Model.Styles)
+  {
+    <link rel="stylesheet" href="@url">
+  }
+</head>
+<body class="@Model.BodyClass">
+  <div id="root" data-page="@Model.Path" style="display:contents"></div>
+  <script type="application/json" id="dashboard-data">@Json.Serialize(ViewData["Dashboard"])</script>
+  <script type="module" src="/dist/main.js"></script>
+</body>
+</html>

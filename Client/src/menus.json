@@ -1,0 +1,41 @@
+[
+  [
+    {"label":"الرئيسية","icon":"home","href":"index.html"},
+    {"label":"الرئيسية 2","icon":"dashboard","href":"index-2.html"},
+    {"label":"الرئيسية 3","icon":"space_dashboard","href":"index-3.html"},
+    {"label":"مهامي","icon":"task_alt","href":"employee.html"},
+    {"label":"الخدمات السريعة","icon":"bolt","children":[{"label":"المراسلات","icon":"mail","href":"#"},{"label":"الخدمات والدعم","icon":"headset_mic","href":"#"},{"label":"طلب خدمة","icon":"assignment","href":"requests/RequestsLanding.html"},{"label":"حجز قاعة","icon":"meeting_room","href":"#"},{"label":"نظام الحضور والانصراف","icon":"schedule","href":"#"}]},
+    {"label":"طلبات الأنظمة والمشاريع","icon":"assignment","children":[{"label":"تقديم طلب جديد","icon":"add_circle","href":"requests/RequestsLanding.html"},{"label":"طلباتي","icon":"list_alt","href":"requests/MyRequests.html"},{"label":"اعتماد طلبات الموظفين","icon":"approval","href":"requests/DeptApproval.html"},{"label":"جمع المتطلبات (BRD)","icon":"description","href":"requests/RequirementsBRD.html"},{"label":"اعتمادات الشراء والطرح","icon":"verified","href":"requests/DigitalDirectorApprovals.html"},{"label":"طلبات الدراسة وإبداء الرأي","icon":"forum","href":"requests/SectionReview.html"},{"label":"مركز الإشعارات","icon":"notifications","href":"requests/NotificationsCenter.html"}]},
+    {"label":"إدارة الإعلانات والتعاميم","icon":"campaign","children":[{"label":"الإعلانات","icon":"newspaper","href":"announcement.html"},{"label":"التعاميم","icon":"description","href":"circular.html"},{"label":"إدارة الإعلانات","icon":"edit_note","href":"admin-announcements.html"}]},
+    {"label":"صفحات الموظفين","icon":"badge","children":[{"label":"صفحة الموظف","icon":"person","href":"employee.html"},{"label":"صفحة المسؤول","icon":"supervisor_account","href":"manager.html"}]},
+    {"label":"إعدادات النظام","icon":"settings","children":[{"label":"قريباً","href":"#"}]},
+    {"label":"الخدمات والدعم","icon":"headset_mic","children":[{"label":"قريباً","href":"#"}]},
+    {"label":"شؤون الموظفين","icon":"group","children":[{"label":"قريباً","href":"#"}]},
+    {"label":"إدارة التوظيف","icon":"badge","children":[{"label":"قريباً","href":"#"}]},
+    {"label":"إدارة نظام البعثات","icon":"school","children":[{"label":"قريباً","href":"#"}]},
+    {"label":"الحضور والانصراف للمحاضرات","icon":"how_to_reg","children":[{"label":"قريباً","href":"#"}]},
+    {"label":"إعدادات اللجان والتقييم","icon":"rate_review","children":[{"label":"قريباً","href":"#"}]},
+    {"label":"إدارة الحجوزات","icon":"event_note","children":[{"label":"قريباً","href":"#"}]},
+    {"label":"المراسلات","icon":"mail","children":[{"label":"قريباً","href":"#"}]},
+    {"label":"أرشفة الملفات","icon":"inventory_2","children":[{"label":"قريباً","href":"#"}]},
+    {"label":"إدارة الاجتماعات","icon":"groups","children":[{"label":"قريباً","href":"#"}]},
+    {"label":"إدارة المشاريع","icon":"account_tree","children":[{"label":"لوحة المحفظة","icon":"monitoring","href":"portfolio.html"},{"label":"لوحة مكتب المشاريع","icon":"dashboard","href":"projects.html"},{"label":"مراجعة الطلب","icon":"rate_review","href":"requests/PMOReview.html"},{"label":"التقدير وتحديد التنفيذ","icon":"calculate","href":"requests/PMOAssessment.html"},{"label":"قائمة التطوير","icon":"format_list_numbered","href":"requests/DevelopmentBacklog.html"},{"label":"متابعة الطرح الخارجي","icon":"gavel","href":"requests/ExternalTendering.html"},{"label":"الإعدادات","icon":"tune","href":"requests/ModuleSettings.html"}]}
+  ],
+  [
+    {"label":"Home","icon":"home","href":"index-en.html"},
+    {"label":"Home 3","icon":"space_dashboard","href":"index-3-en.html"},
+    {"label":"Announcements & Circulars","icon":"campaign","children":[{"label":"Announcements","icon":"newspaper","href":"announcement.html"},{"label":"Circulars","icon":"description","href":"circular.html"}]},
+    {"label":"System Settings","icon":"settings","children":[{"label":"Coming soon","href":"#"}]},
+    {"label":"Services & Support","icon":"headset_mic","children":[{"label":"Coming soon","href":"#"}]},
+    {"label":"Employee Affairs","icon":"group","children":[{"label":"Coming soon","href":"#"}]},
+    {"label":"Recruitment","icon":"badge","children":[{"label":"Coming soon","href":"#"}]},
+    {"label":"Scholarships","icon":"school","children":[{"label":"Coming soon","href":"#"}]},
+    {"label":"Lecture Attendance","icon":"how_to_reg","children":[{"label":"Coming soon","href":"#"}]},
+    {"label":"Committees & Evaluation","icon":"rate_review","children":[{"label":"Coming soon","href":"#"}]},
+    {"label":"Bookings","icon":"event_note","children":[{"label":"Coming soon","href":"#"}]},
+    {"label":"Correspondence","icon":"mail","children":[{"label":"Coming soon","href":"#"}]},
+    {"label":"File Archiving","icon":"inventory_2","children":[{"label":"Coming soon","href":"#"}]},
+    {"label":"Meetings","icon":"groups","children":[{"label":"Coming soon","href":"#"}]},
+    {"label":"Project Management","icon":"account_tree","children":[{"label":"Coming soon","href":"#"}]}
+  ]
+]
