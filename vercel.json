@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm ci --prefix Client --include=dev",
+  "buildCommand": "npm run build --prefix Client && node Client/export-static.mjs",
+  "outputDirectory": "vercel-output",
+  "cleanUrls": false,
+  "redirects": [{ "source": "/", "destination": "/index-3.html", "permanent": false }]
+}

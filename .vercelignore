@@ -1,0 +1,7 @@
+.vercel
+vercel-output
+Client/node_modules
+wwwroot/dist
+bin
+obj
+.vs

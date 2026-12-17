@@ -37,3 +37,7 @@ Deploy the contents of the publish directory to a .NET 10 host at the site root.
 ## Data
 
 This is a prototype. It preserves example records, placeholder links and simulated actions. Approvals, attendance, request submissions and other demo actions do not change university records. Connect authorized APIs and enforce authentication and role checks on the server before using real data.
+
+## Vercel preview
+
+Import this repository at its root. The checked-in Vercel configuration builds the React client, exports the 41 page shells from `Pages.json`, and serves only `vercel-output`. The root redirects to the Arabic Home 3 page. Both builds use `DashboardSample.json` for sample counts. This static deployment has no ASP.NET server, database or live authentication. Keep private data out of the exported files.

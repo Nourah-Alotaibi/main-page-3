@@ -3,7 +3,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <DefaultItemExcludes>$(DefaultItemExcludes);Client/node_modules/**</DefaultItemExcludes>
+    <DefaultItemExcludes>$(DefaultItemExcludes);Client/node_modules/**;vercel-output/**;.vercel/**</DefaultItemExcludes>
   </PropertyGroup>
   <ItemGroup>
     <Content Remove="Client/**;wwwroot/dist/**" />

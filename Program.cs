@@ -21,10 +21,12 @@ app.Run();
 public record PortalPage(string Path, string Title, string Language, string BodyClass, string[] Styles);
 public record DashboardData(int[] Tasks, int[] Mail);
 
-public class DashboardService
+public class DashboardService(IWebHostEnvironment host)
 {
-    // Same sample counts as the original site, grouped in display order.
-    public DashboardData GetSummary() => new([10, 6, 4], [4, 12, 2]);
+    private readonly DashboardData summary = JsonSerializer.Deserialize<DashboardData>(
+        File.ReadAllText(Path.Combine(host.ContentRootPath, "DashboardSample.json")),
+        JsonSerializerOptions.Web)!;
+    public DashboardData GetSummary() => summary;
 }
 
 public class PortalController(IReadOnlyDictionary<string, PortalPage> pages, DashboardService dashboard) : Controller
